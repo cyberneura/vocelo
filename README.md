@@ -6,6 +6,22 @@ transcript into the focused application. Japanese (`ja-JP`) is the default.
 
 Website: https://www.cyberneura.com/app/vocelo
 
+![The Vocelo menu under the microphone icon, with Start Voice Input, Open Configuration and Copy Last Transcript](docs/images/menu.png)
+
+## What it can do
+
+**[See every feature with screenshots →](docs/features.md)**
+
+- **Hold, speak, let go.** The text is typed into the field you were in, in any app.
+- **Live text on screen.** A panel in the middle of the screen shows what was heard, without taking the focus.
+- **Stays on the Mac.** Only on-device recognition; no audio or text is saved, and there is no network code.
+- **No key to hold.** Start Voice Input in the menu, then Stop and Insert or tap the hotkey.
+- **Types only where you meant.** Nothing is typed if the app or field changed, or into a password field; the
+  clipboard is put back after a paste.
+- **Copy Last Transcript.** Get the text back if it could not be typed.
+- **Long speech.** Minutes of speech are split into parts and joined in order.
+- **Settings in a file.** Hotkey, punctuation and language in `~/.config/vocelo/config.yaml`.
+
 ## Installation
 
 ```sh
